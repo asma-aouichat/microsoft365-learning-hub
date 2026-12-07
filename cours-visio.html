@@ -1,0 +1,255 @@
+html
+<html lang="fr">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Chapitres 9 et 10 — Microsoft Visio | Microsoft 365 Learning Hub</title>
+<style>
+:root{--navy:#172554;--blue:#2563eb;--light:#eff6ff;--ink:#172033;--muted:#64748b;--line:#dbe4f0;--bg:#f5f7fb;--green:#047857}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+header{background:linear-gradient(115deg,#172554,#2563eb);color:white;padding:35px max(22px,calc((100vw - 1120px)/2))}
+header small{opacity:.85;letter-spacing:.08em;text-transform:uppercase}h1{font-size:clamp(1.8rem,4vw,2.7rem);margin:.3em 0}header p{max-width:700px;opacity:.92}
+main{max-width:1120px;margin:28px auto;padding:0 20px 60px}nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+nav a{color:#1e40af;background:white;border:1px solid var(--line);padding:9px 15px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.9rem}
+section{background:white;border:1px solid var(--line);border-radius:16px;padding:25px;margin-bottom:20px;box-shadow:0 3px 12px #17255408}
+h2{margin:0 0 14px;font-size:1.4rem;color:var(--navy)}h3{color:#1e3a8a;margin:18px 0 8px}
+p{margin:9px 0}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.tile{padding:18px;border:1px solid var(--line);border-radius:12px;background:#fbfdff}.tile strong{display:block;margin-bottom:5px;color:#1d4ed8}
+.steps{padding-left:22px}.steps li{padding:4px 0}.tag{display:inline-block;background:#dbeafe;color:#1e40af;border-radius:20px;padding:3px 10px;font-size:.8rem;font-weight:700}
+button{font:inherit;cursor:pointer;border:0;border-radius:9px;padding:10px 14px;font-weight:650;background:var(--blue);color:white}
+button.secondary{background:#e8eef8;color:#1e3a8a}button.danger{background:#fee2e2;color:#991b1b}button:focus-visible,a:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.workspace{display:grid;grid-template-columns:190px minmax(0,1fr);gap:15px}
+.palette{border:1px solid var(--line);background:#f8fafc;border-radius:12px;padding:14px}.palette button{width:100%;margin:5px 0;text-align:left;background:white;color:var(--navy);border:1px solid var(--line)}
+.canvas-wrap{min-width:0;overflow:auto;border:1px solid #cbd5e1;border-radius:12px;background-color:white;background-image:radial-gradient(#d7e2f2 1px,transparent 1px);background-size:20px 20px}
+#diagram{display:block;width:100%;min-width:580px;touch-action:none;user-select:none} .node{cursor:grab}.node:active{cursor:grabbing}.node.selected .shape{stroke:#ea580c;stroke-width:3}
+.node text{pointer-events:none;font-size:13px;font-weight:650;fill:#172554}.edge{stroke:#64748b;stroke-width:2.5;fill:none;pointer-events:none}
+.notice{padding:12px 15px;border-radius:10px;background:#eff6ff;color:#1e40af;margin:12px 0}.feedback{font-weight:600;min-height:28px}
+details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:650}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
+@media(max-width:700px){.workspace{grid-template-columns:1fr}.palette{display:flex;flex-wrap:wrap;gap:6px}.palette h3{width:100%;margin:0}.palette button{width:auto;flex:1 1 130px}section{padding:18px}}
+</style>
+<meta content="#1664b4" name="theme-color"/><style>
+/* Microsoft 365 Learning Hub — Visio pack design system */
+:root{--navy:#143d75;--blue:#1664b4;--light:#eef6ff;--ink:#20334f;--muted:#64748b;--line:#dce7f3;--bg:#f4f7fb;--green:#047857}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,sans-serif}
+.topbar{position:sticky;top:0;z-index:30;background:linear-gradient(100deg,#0f4b90,#1572b8);color:#fff;padding:0;box-shadow:0 3px 15px #163c7124}
+.shell{max-width:1350px;margin:auto}
+.topbar-inner{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 26px}
+.brand{display:flex;align-items:center;gap:13px;color:white;text-decoration:none;font-weight:750;font-size:1.05rem}
+.visio-logo,.sidebar-app,.hero-app{display:grid;place-items:center;background:linear-gradient(140deg,#3ab7d8,#1162aa);color:#fff;font-weight:900;border-radius:9px;box-shadow:0 5px 14px #073e6e44}
+.visio-logo{width:38px;height:38px;font-size:24px}
+.toplinks{display:flex;gap:22px}.toplinks a{color:#eaf5ff;text-decoration:none;font-weight:600;font-size:.92rem}
+.toplinks a:hover{text-decoration:underline}
+main.course-layout{max-width:1350px;display:grid;grid-template-columns:258px minmax(0,1fr);gap:26px;padding:26px 25px 65px;align-items:start}
+.course-sidebar{position:sticky;top:92px;max-height:calc(100vh - 110px);overflow-y:auto;background:#fff;border:1px solid var(--line);border-radius:15px;padding:16px;box-shadow:0 6px 22px #163c7109}
+.sidebar-heading{display:flex;align-items:center;gap:10px;padding:4px 5px 16px;border-bottom:1px solid var(--line)}
+.sidebar-heading strong{display:block;font-size:.95rem}.sidebar-heading small{display:block;color:var(--muted);font-size:.76rem}
+.sidebar-app{width:38px;height:38px;font-size:22px;flex-shrink:0}
+.side-label{font-size:.73rem;color:#64748b;font-weight:800;letter-spacing:.09em;margin:19px 8px 7px}
+.course-sidebar>a{display:block;text-decoration:none;padding:10px 12px;border-radius:9px;font-size:.88rem;font-weight:600;color:#405470;margin:3px 0}
+.course-sidebar>a:hover,.course-sidebar>a.active{background:#eaf3ff;color:#1356a3}
+.sidebar-note{background:#eff6ff;border-radius:11px;padding:13px;margin-top:18px;font-size:.82rem;border:1px solid #d7e8ff}
+.sidebar-note p{margin:4px 0}
+.course-content{min-width:0}
+.course-hero{background:linear-gradient(120deg,#123e78,#1875b8);border-radius:17px;padding:34px 36px;color:white;box-shadow:0 9px 30px #0f4b9023}
+.eyebrow{letter-spacing:.11em;font-size:.74rem;font-weight:750;color:#cde9ff}
+.hero-line{display:flex;justify-content:space-between;align-items:center;gap:25px}
+.course-hero h1{font-size:clamp(1.65rem,3.4vw,2.5rem);line-height:1.16;margin:12px 0}
+.course-hero p{font-size:1rem;max-width:700px;color:#e1efff}
+.hero-app{height:92px;width:92px;font-size:55px;background:linear-gradient(145deg,#31b9d6,#0962a7);border:2px solid #ffffff55;flex-shrink:0}
+.hero-meta{display:flex;flex-wrap:wrap;gap:18px;color:#d9ecff;font-size:.86rem;margin-top:18px}
+.quick-links{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 22px}
+.quick-links a{padding:9px 15px;border-radius:9px;background:white;color:#15599f;border:1px solid var(--line);font-weight:700;text-decoration:none;font-size:.87rem}
+.quick-links a:hover{background:#e9f3ff}
+section.course-section{background:#fff;border:1px solid var(--line);border-radius:15px;padding:28px 30px;margin-bottom:22px;box-shadow:0 4px 16px #163c7108}
+section.course-section h2{font-size:1.45rem;color:#123f7a;padding-bottom:12px;border-bottom:1px solid #e6edf6}
+section.course-section h3{color:#145b9c;font-size:1.1rem}
+.tile{background:#fbfdff;border-color:#dae8f7}
+.tile strong{color:#135ca8}
+.notice{background:#eef6ff;border-left:4px solid #2277c5;color:#234c7e}
+.tag{background:#e6f2ff;color:#155a9d}
+button{background:#1768b2}button.secondary{background:#e8f2ff;color:#145a9b}
+.workspace{grid-template-columns:185px minmax(0,1fr)}
+.canvas-wrap{box-shadow:inset 0 1px 8px #123e7812}
+footer{background:#eaf1fa;color:#5b6f89;padding:22px}
+@media(max-width:920px){main.course-layout{grid-template-columns:1fr}.course-sidebar{position:static;max-height:none;display:flex;flex-wrap:wrap;gap:4px}.sidebar-heading,.sidebar-note{width:100%}.side-label{width:100%;margin-top:12px}.course-sidebar>a{display:inline-block}}
+@media(max-width:600px){.topbar-inner{padding:12px 16px;flex-wrap:wrap}.toplinks{gap:14px}.toplinks a{font-size:.8rem}main.course-layout{padding:16px 12px 40px}.course-hero{padding:24px 19px}.hero-app{display:none}section.course-section{padding:20px 16px}.workspace{grid-template-columns:1fr}}
+@media print{.topbar,.course-sidebar,.quick-links,.toolbar{display:none!important}main.course-layout{display:block;padding:0}.course-hero{color:#000;background:#fff;border:1px solid #ddd}section.course-section{break-inside:avoid;box-shadow:none}}
+</style></head>
+<body><header class="topbar"><div class="shell topbar-inner"><a aria-label="Accueil Microsoft 365 Learning Hub" class="brand" href="index.html"><span class="visio-logo">V</span><span>Microsoft 365 Learning Hub</span></a><nav aria-label="Navigation de la plateforme" class="toplinks"><a href="index.html#cours">Cours</a><a href="exercices.html">Exercices</a><a href="ressources.html">Ressources</a></nav></div></header>
+
+<main class="shell course-layout"><aside aria-label="Sommaire du module" class="course-sidebar"><div class="sidebar-heading"><span class="sidebar-app">V</span><div><strong>Microsoft Visio</strong><small>Chapitres 09 et 10</small></div></div><div class="side-label">CHAPITRE 09</div><a href="#objectifs">01 · Objectifs</a><a href="#cours">02 · Présentation et interface</a><a href="#exemples">03 · Formes et symboles</a><a href="#cours-detaille">04 · Fonctions essentielles</a><a href="#exercices">05 · Exercices</a><a href="#laboratoire">06 · Laboratoire 9</a><a href="#mise-en-situation">07 · Étude de cas</a><div class="side-label">CHAPITRE 10</div><a href="#chapitre10">08 · Diagrammes et plans</a><a href="#exercices10">09 · Exercices</a><a href="#laboratoire10">10 · Laboratoire 10</a><a href="#evaluation">11 · Révision</a><div class="sidebar-note"><strong>Votre objectif</strong><p>Créer, organiser et finaliser des diagrammes et des plans professionnels dans Visio.</p></div></aside><article class="course-content"><div class="course-hero"><div class="eyebrow">MICROSOFT 365 LEARNING HUB · PACK VISIO</div><div class="hero-line"><div><h1>Microsoft Visio — Diagrammes et plans</h1><p>Chapitres 9 et 10 : prise en main, conception, connexions, annotations et production d’un diagramme professionnel.</p></div><span aria-hidden="true" class="hero-app">V</span></div><div class="hero-meta"><span>◉ Niveau débutant à intermédiaire</span><span>◷ 2 chapitres · 2 laboratoires</span></div></div><div class="quick-links"><a href="#cours">Chapitre 9</a><a href="#laboratoire">Laboratoire 9</a><a href="#chapitre10">Chapitre 10</a><a href="#laboratoire10">Laboratoire 10</a></div><section class="course-section" id="objectifs"><h2>Objectifs du chapitre</h2><p>À la fin de ce chapitre, vous serez capable de :</p><div class="grid">
+<div class="tile"><strong>01 · Interface</strong>Repérer le ruban, les modèles, les volets de formes et la zone de dessin.</div>
+<div class="tile"><strong>02 · Diagrammes</strong>Choisir un modèle adapté à une situation.</div>
+<div class="tile"><strong>03 · Construction</strong>Insérer, déplacer et relier des formes.</div>
+<div class="tile"><strong>04 · Mise en page</strong>Aligner, organiser et présenter un diagramme lisible.</div>
+</div></section><section class="course-section" id="cours"><h2>Chapitre 9 — Les fonctionnalités essentielles</h2>
+<h3>1. Présentation et personnalisation de l’interface</h3><p>Microsoft Visio permet de réaliser des organigrammes, diagrammes de processus, plans et schémas. Son environnement comprend le <strong>ruban</strong>, le <strong>volet Formes</strong>, la <strong>page de dessin</strong> et les commandes d’affichage. Les fonctionnalités exactes varient selon la version utilisée (application de bureau ou Visio pour le web).</p>
+<h3>2. Modèles de diagrammes</h3><p>Un modèle fournit une structure et des bibliothèques de formes adaptées à un besoin : <strong>organigramme</strong>, <strong>diagramme de flux</strong>, <strong>réseau</strong> ou <strong>plan d’étage</strong>.</p>
+<h3>3. Formes et connecteurs</h3><p>Les formes représentent des étapes, décisions ou résultats. Les connecteurs montrent le sens de circulation et les relations entre éléments. Privilégiez les connecteurs attachés aux formes afin qu’ils suivent leurs déplacements.</p>
+<h3>4. Bibliothèques de symboles</h3><p>Les bibliothèques, également appelées <em>gabarits</em>, regroupent les symboles disponibles selon le type de diagramme.</p>
+<h3>5. Organisation des éléments</h3><p>Utilisez l’alignement, la distribution, les regroupements et une mise en forme cohérente pour faciliter la lecture du diagramme.</p>
+</section><section class="course-section" id="exemples"><h2>Reconnaître les symboles</h2><div class="grid">
+<div class="tile"><svg aria-label="Terminaison" height="52" viewbox="0 0 120 52" width="120"><rect fill="#dbeafe" height="34" rx="17" stroke="#2563eb" stroke-width="2" width="112" x="4" y="9"></rect></svg><strong>Début / Fin</strong>Rectangle arrondi : point de départ ou de fin.</div>
+<div class="tile"><svg aria-label="Processus" height="52" viewbox="0 0 120 52" width="120"><rect fill="#dcfce7" height="34" stroke="#059669" stroke-width="2" width="112" x="4" y="9"></rect></svg><strong>Processus</strong>Rectangle : action à effectuer.</div>
+<div class="tile"><svg aria-label="Décision" height="52" viewbox="0 0 120 52" width="120"><polygon fill="#fef3c7" points="60,3 112,26 60,49 8,26" stroke="#d97706" stroke-width="2"></polygon></svg><strong>Décision</strong>Losange : question avec plusieurs issues.</div>
+</div></section><section class="course-section" id="cours-detaille">
+<span class="tag">Cours détaillé · 6 parties</span>
+<h2>Apprendre Microsoft Visio pas à pas</h2>
+<p>Ce parcours est conçu pour des débutants. Les manipulations sont décrites pour les versions récentes de Visio. Les menus et certaines fonctions peuvent différer entre Visio pour le web et l’application de bureau.</p>
+<h3>Partie 1 — Découvrir Visio et son interface</h3>
+<p><strong>Définition :</strong> Visio est un logiciel de création de diagrammes permettant de communiquer visuellement un processus, une structure, un réseau ou un plan. Contrairement à un dessin libre, un diagramme utilise des formes standardisées et des relations explicites.</p>
+<ol class="steps"><li>Ouvrez Visio depuis Microsoft 365, si votre licence le permet, ou lancez l’application de bureau.</li><li>Choisissez <strong>Nouveau</strong>, puis un modèle ou un diagramme vierge.</li><li>Repérez le <strong>ruban</strong> (commandes), le <strong>volet Formes</strong> (bibliothèques), la <strong>page de dessin</strong> (espace de travail) et les outils de <strong>zoom</strong>.</li><li>Essayez de modifier le zoom, d’afficher une grille si disponible et d’enregistrer votre fichier.</li></ol>
+<div class="notice"><strong>À retenir :</strong> le ruban donne accès aux actions; les gabarits contiennent les formes; la page accueille le diagramme. Un modèle détermine les formes proposées au départ.</div>
+<h3>Partie 2 — Choisir le bon modèle</h3>
+<div class="grid">
+<div class="tile"><strong>Diagramme de flux</strong>Décrit les étapes et les décisions d’un processus : commande, inscription, dépannage.</div>
+<div class="tile"><strong>Organigramme hiérarchique</strong>Représente les rôles et relations de responsabilité dans une organisation.</div>
+<div class="tile"><strong>Diagramme réseau</strong>Représente des équipements et leurs connexions : ordinateurs, commutateurs, routeurs.</div>
+<div class="tile"><strong>Plan d’étage</strong>Représente la disposition physique des pièces et des équipements.</div>
+</div>
+<p><strong>Méthode :</strong> identifiez d’abord ce que vous voulez communiquer. S’agit-il d’une succession d’actions, d’une hiérarchie, de connexions techniques ou d’un espace physique ? Choisissez ensuite le modèle correspondant.</p>
+<h3>Partie 3 — Ajouter et modifier des formes</h3>
+<ol class="steps"><li>Dans le volet Formes, repérez le symbole souhaité.</li><li>Faites-le glisser sur la page.</li><li>Déplacez-le et ajustez sa taille à l’aide des poignées de sélection.</li><li>Saisissez un libellé court, précis et orienté action, par exemple « Vérifier le paiement ».</li><li>Appliquez un style cohérent : mêmes couleurs pour des fonctions similaires et dimensions comparables.</li></ol>
+<p><strong>Symboles courants :</strong> rectangle arrondi = début/fin; rectangle = opération; losange = décision; parallélogramme = entrée/sortie dans de nombreuses conventions de diagrammes de flux. Les conventions peuvent varier selon le modèle.</p>
+<h3>Partie 4 — Relier les formes</h3>
+<p>Un <strong>connecteur</strong> indique une relation entre deux formes. Dans un diagramme de flux, une flèche précise généralement l’ordre de progression. Un connecteur attaché à une forme se réajuste lorsqu’on déplace cette dernière.</p>
+<ol class="steps"><li>Activez l’outil Connecteur, ou utilisez les commandes de connexion proposées par Visio.</li><li>Reliez la forme source à la forme destination.</li><li>Ajoutez des flèches pour rendre le sens de lecture explicite.</li><li>Étiquetez les sorties d’une décision : « Oui » et « Non ».</li><li>Déplacez une forme et vérifiez que les connecteurs restent correctement attachés.</li></ol>
+<div class="notice"><strong>Erreur fréquente :</strong> utiliser de simples lignes décoratives à la place de connecteurs attachés. Le diagramme devient difficile à maintenir lorsqu’on réorganise les formes.</div>
+<h3>Partie 5 — Utiliser les gabarits et les bibliothèques</h3>
+<p>Un <strong>gabarit</strong> est une collection de formes adaptées à une famille de diagrammes. Les bibliothèques facilitent la cohérence visuelle : équipements réseau, symboles de flux, éléments d’architecture, etc.</p>
+<p>Explorez les catégories disponibles dans le volet Formes. Vérifiez que chaque symbole est pertinent pour le modèle utilisé; évitez de mélanger plusieurs conventions sans explication.</p>
+<h3>Partie 6 — Organiser, enregistrer et partager</h3>
+<ol class="steps"><li>Disposez les étapes dans un ordre de lecture naturel, généralement de haut en bas ou de gauche à droite.</li><li>Alignez les formes et répartissez les espacements de façon régulière.</li><li>Réduisez les croisements de connecteurs et gardez des libellés concis.</li><li>Utilisez le regroupement lorsque plusieurs éléments doivent être manipulés ensemble.</li><li>Enregistrez dans le format Visio disponible, généralement <code>.vsdx</code>, et exportez en PDF ou en image selon les options de votre version.</li></ol>
+<p><strong>Liste de vérification :</strong> un titre explicite, un début et une fin identifiables, des flèches lisibles, des décisions avec issues indiquées, une mise en page équilibrée et aucune forme isolée par erreur.</p>
+</section><section class="course-section" id="exercices"><div class="notice"><strong>Progression conseillée :</strong> exercices 1 et 2 après les parties 1–2; exercices 3 et 4 après les parties 3–4; exercices 5 et 6 après les parties 5–6. Réalisez ensuite le laboratoire 9.</div>
+<span class="tag">Exercices d’application</span>
+<h2>Exercices progressifs et autocorrection</h2>
+<p>Rédigez vos réponses avant de consulter les pistes de correction. Les exercices ne sont pas à choix multiples.</p>
+<div class="grid">
+<div class="tile"><strong>Exercice 1 — Compréhension</strong><p>Expliquez avec vos propres mots la différence entre un modèle, un gabarit, une forme et un connecteur. Donnez un exemple pour chacun.</p><details><summary>Voir les éléments de réponse</summary><p>Modèle : point de départ adapté à un type de diagramme. Gabarit : collection de formes. Forme : symbole représentant un élément. Connecteur : relation ou flux entre formes.</p></details></div>
+<div class="tile"><strong>Exercice 2 — Choix de modèle</strong><p>Une entreprise veut représenter les liens entre directeur, responsables et employés. Quel modèle utiliser et pourquoi ?</p><details><summary>Voir la correction</summary><p>Un organigramme hiérarchique, car il représente les relations de responsabilité.</p></details></div>
+<div class="tile"><strong>Exercice 3 — Analyse d’erreurs</strong><p>Un diagramme possède trois losanges sans sorties nommées, plusieurs flèches croisées et des textes très longs. Identifiez trois améliorations concrètes.</p><details><summary>Voir la correction</summary><p>Nommer les branches des décisions, réorganiser les formes pour limiter les croisements et raccourcir les libellés.</p></details></div>
+<div class="tile"><strong>Exercice 4 — Séquence</strong><p>Décrivez les formes et les connecteurs nécessaires pour représenter : « Saisir un mot de passe; s’il est correct, autoriser l’accès; sinon, afficher une erreur. »</p><details><summary>Voir une solution possible</summary><p>Début → Saisir le mot de passe → Mot de passe correct ? → Oui : Autoriser l’accès → Fin; Non : Afficher une erreur → Fin. Une variante peut permettre une nouvelle tentative.</p></details></div>
+</div>
+<h3>Exercice 5 — Création guidée dans Visio</h3>
+<p><strong>Contexte :</strong> un client passe une commande en ligne. Le système vérifie la disponibilité de l’article. Si l’article est disponible, la commande est confirmée; sinon, un message d’indisponibilité est affiché.</p>
+<ol class="steps"><li>Créez un diagramme de flux à partir du modèle adapté.</li><li>Ajoutez un début, une étape « Recevoir la commande », une décision « Article disponible ? », deux actions et une fin.</li><li>Reliez les éléments en indiquant « Oui » et « Non » sur les branches.</li><li>Alignez les formes, appliquez une mise en forme uniforme et exportez le résultat.</li></ol>
+<details><summary>Afficher une proposition de structure</summary><p>Début → Recevoir la commande → Article disponible ? → Oui : Confirmer la commande → Fin; Non : Afficher « Indisponible » → Fin.</p></details>
+<h3>Exercice 6 — Défi autonome</h3>
+<p>Concevez un diagramme représentant l’emprunt d’un livre à la bibliothèque : identification de l’usager, vérification de la disponibilité, emprunt ou message d’indisponibilité, puis fin. Ajoutez une condition supplémentaire : l’usager possède-t-il une carte valide ?</p>
+<p><strong>Livrable :</strong> diagramme Visio avec au moins deux décisions, branches identifiées et connecteurs attachés.</p>
+</section><section class="course-section" id="laboratoire"><span class="tag">Laboratoire 9</span><h2>Compléter un premier diagramme</h2><p><strong>Durée indicative :</strong> 30 à 45 minutes. <strong>Prérequis :</strong> reconnaître les symboles de début/fin, processus et décision.</p>
+<p><strong>Situation :</strong> un système vérifie une note. Si la note est supérieure ou égale à 60, il affiche « Réussi » ; sinon, il affiche « Échec ».</p>
+<p><strong>Travail demandé :</strong> ajoutez les formes manquantes, renommez-les si nécessaire, déplacez-les pour obtenir un organigramme clair, puis créez les connexions correspondant à l’algorithme.</p>
+<div class="notice"><strong>Mode d’emploi :</strong> cliquez sur une forme de la palette pour l’ajouter. Cliquez sur une forme du diagramme pour la sélectionner. En mode « Relier », cliquez successivement sur la forme source et la forme destination. Faites glisser les formes pour les déplacer. Double-cliquez sur une forme pour modifier son texte.</div>
+<div class="toolbar"><button aria-pressed="false" class="secondary" id="connectBtn">Mode : Sélection</button><button class="secondary" id="renameBtn">Renommer</button><button class="danger" id="deleteBtn">Supprimer</button><button class="secondary" id="resetBtn">Réinitialiser</button></div>
+<div class="workspace"><aside class="palette"><h3>Bibliothèque</h3><button data-add="start">◯ Début / Fin</button><button data-add="process">▭ Processus</button><button data-add="decision">◇ Décision</button><p class="muted" style="font-size:.85rem">Ajoutez les étapes « Réussi » et « Échec », puis une fin. Reliez chaque branche à la fin.</p></aside>
+<div class="canvas-wrap"><svg aria-label="Éditeur interactif d'organigramme" id="diagram" role="img" viewbox="0 0 780 490"><defs><marker id="arrow" markerheight="10" markerwidth="10" orient="auto" refx="9" refy="5"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"></path></marker></defs><g id="edges"></g><g id="nodes"></g></svg></div></div>
+<div class="toolbar"><button id="checkBtn">Vérifier mon diagramme</button><button class="secondary" id="saveBtn">Enregistrer localement</button><button class="secondary" id="exportBtn">Exporter en SVG</button></div>
+<p aria-live="polite" class="feedback" id="feedback" role="status"></p>
+<details><summary>Afficher les étapes attendues (indice)</summary><p>Début → Saisir la note → Note ≥ 60 ? → « Réussi » ou « Échec » → Fin. Les deux branches de la décision doivent rejoindre la fin.</p></details>
+</section><section class="course-section" id="mise-en-situation"><span class="tag">Mise en situation professionnelle</span><h2>Étude de cas — Gestion des demandes de soutien informatique</h2>
+<p><strong>Problème :</strong> un service informatique reçoit une demande. Si elle concerne un problème de mot de passe, elle est transmise à l’équipe des comptes; sinon, elle est transmise au soutien technique. Chaque équipe traite la demande avant sa clôture.</p>
+<h3>Travail préparatoire</h3><ol class="steps"><li>Repérez les <strong>actions</strong> et la <strong>condition</strong>.</li><li>Écrivez le parcours sous forme d’étapes avant d’utiliser Visio.</li><li>Choisissez le symbole adapté à chaque étape.</li><li>Créez le diagramme et nommez les deux sorties de la décision.</li><li>Faites relire votre diagramme : une autre personne doit comprendre le processus sans l’énoncé.</li></ol>
+<details><summary>Proposition de correction et justification</summary><p>Début → Recevoir la demande → Problème de mot de passe ? → <strong>Oui</strong> : Transmettre à l’équipe des comptes → Traiter la demande → Clôturer → Fin; <strong>Non</strong> : Transmettre au soutien technique → Traiter la demande → Clôturer → Fin.</p><p>La décision est un losange; les actions sont des rectangles; les extrémités sont des formes début/fin. Les branches doivent être identifiées.</p></details>
+<h3>Grille d’évaluation formative</h3><table style="width:100%;border-collapse:collapse"><thead><tr><th style="text-align:left;padding:10px;border-bottom:1px solid #cbd5e1">Critère</th><th style="text-align:left;padding:10px;border-bottom:1px solid #cbd5e1">Points</th></tr></thead><tbody><tr><td style="padding:10px">Étapes et logique du processus</td><td>4</td></tr><tr><td style="padding:10px">Symboles adaptés</td><td>2</td></tr><tr><td style="padding:10px">Connecteurs et branches Oui/Non</td><td>2</td></tr><tr><td style="padding:10px">Lisibilité et organisation</td><td>2</td></tr></tbody></table><p><strong>Total : 10 points.</strong> La logique et la compréhension du processus priment sur les détails purement esthétiques.</p></section><section class="course-section" id="chapitre10">
+<span class="tag">Chapitre 10</span>
+<h2>Création de diagrammes et de plans avec Visio</h2>
+<p>Un diagramme professionnel doit être <strong>exact, lisible et cohérent</strong>. Un plan ajoute une exigence particulière : la correspondance entre les dimensions réelles et celles représentées. Les procédures suivantes s'appliquent selon les fonctionnalités offertes par votre version de Visio.</p>
+<h3>1. Choix du format de page</h3>
+<p>Avant de dessiner, déterminez la destination du document : affichage à l'écran, impression, présentation ou partage. Sélectionnez une orientation portrait ou paysage et un format adapté, par exemple A4 pour un schéma simple ou A3 pour un plan plus détaillé.</p>
+<ol class="steps"><li>Créez un nouveau document à partir du modèle approprié.</li><li>Ouvrez les paramètres de mise en page et sélectionnez le format de papier.</li><li>Choisissez l'orientation et vérifiez les marges.</li><li>Affichez la grille et les repères, lorsqu'ils sont disponibles, pour faciliter le placement.</li><li>Vérifiez l'aperçu avant impression : aucune forme ni annotation ne doit être coupée.</li></ol>
+<h3>2. Choix et interprétation de l'échelle</h3>
+<p>Une <strong>échelle</strong> établit le rapport entre une distance dessinée et une distance réelle. Elle est essentielle pour les plans physiques, mais n'est généralement pas nécessaire pour les organigrammes et diagrammes de flux.</p>
+<div class="grid"><div class="tile"><strong>Échelle 1:50</strong>1 cm sur le dessin représente 50 cm en réalité. Une longueur réelle de 4 m occupe 8 cm sur le plan.</div><div class="tile"><strong>Échelle 1:100</strong>1 cm sur le dessin représente 100 cm en réalité. Une longueur réelle de 4 m occupe 4 cm sur le plan.</div><div class="tile"><strong>Diagramme logique</strong>Les dimensions visuelles servent à organiser les informations, et non à représenter des mesures réelles.</div></div>
+<p><strong>Calcul :</strong> longueur dessinée = longueur réelle ÷ dénominateur de l'échelle, avec les deux longueurs exprimées dans la même unité. Par exemple, 600 cm ÷ 100 = 6 cm à l'échelle 1:100.</p>
+<div class="notice"><strong>Attention :</strong> l'échelle d'un dessin Visio et le facteur de zoom de l'écran sont deux notions différentes. Un zoom à 200 % ne change pas l'échelle réelle du plan.</div>
+<h3>3. Représentation des éléments géométriques</h3>
+<p>Les rectangles, cercles, lignes, arcs et polygones servent à construire les éléments d'un plan. Pour un plan de salle, les rectangles peuvent représenter les tables, les lignes les murs et les arcs le sens d'ouverture d'une porte, selon la bibliothèque utilisée.</p>
+<ol class="steps"><li>Placez les éléments structurants avant les détails.</li><li>Définissez des dimensions cohérentes.</li><li>Utilisez les outils d'alignement et de distribution.</li><li>Évitez les chevauchements involontaires.</li><li>Ajoutez des cotes lorsque les dimensions sont importantes.</li></ol>
+<h3>4. Utilisation des formes et symboles</h3>
+<p>Choisissez des symboles reconnaissables et homogènes. Dans un diagramme de flux, conservez les conventions : rectangle pour une action, losange pour une décision, forme arrondie pour un début ou une fin. Dans un plan, privilégiez les bibliothèques spécialisées, par exemple celles des murs, portes et mobilier lorsqu'elles sont disponibles.</p>
+<h3>5. Connexions entre les éléments</h3>
+<p>Pour un diagramme, utilisez des <strong>connecteurs attachés</strong> aux formes et orientez les flèches selon le parcours. Pour un plan, les lignes peuvent au contraire représenter des éléments physiques : murs, conduites ou câbles. Distinguez donc une liaison logique d'un tracé géométrique.</p>
+<p>Lorsqu'une décision comporte deux issues, nommez les branches « Oui » et « Non ». Contrôlez ensuite que chaque chemin mène à une étape suivante ou à une fin clairement identifiée.</p>
+<h3>6. Annotations et cartouche</h3>
+<p>Les <strong>annotations</strong> expliquent les symboles, dimensions, conditions ou particularités. Elles doivent être courtes et proches de l'élément concerné, sans masquer les connexions.</p>
+<p>Le <strong>cartouche</strong> est un bloc d'identification, souvent placé en bas à droite d'un plan. Il facilite la lecture, la traçabilité et la mise à jour du document.</p>
+<table><tr><td style="padding:9px;border-bottom:1px solid #e2e8f0"><strong>Champ du cartouche</strong></td><td style="padding:9px;border-bottom:1px solid #e2e8f0"><strong>Exemple</strong></td></tr><tr><td style="padding:9px;border-bottom:1px solid #e2e8f0">Titre</td><td style="padding:9px;border-bottom:1px solid #e2e8f0">Plan d'aménagement d'une salle informatique</td></tr><tr><td style="padding:9px;border-bottom:1px solid #e2e8f0">Auteur</td><td style="padding:9px;border-bottom:1px solid #e2e8f0">Nom de l'étudiant</td></tr><tr><td style="padding:9px;border-bottom:1px solid #e2e8f0">Date</td><td style="padding:9px;border-bottom:1px solid #e2e8f0">JJ/MM/AAAA</td></tr><tr><td style="padding:9px;border-bottom:1px solid #e2e8f0">Version</td><td style="padding:9px;border-bottom:1px solid #e2e8f0">1.0</td></tr><tr><td style="padding:9px;border-bottom:1px solid #e2e8f0">Échelle</td><td style="padding:9px;border-bottom:1px solid #e2e8f0">1:50 (si applicable)</td></tr><tr><td style="padding:9px;border-bottom:1px solid #e2e8f0">Référence</td><td style="padding:9px;border-bottom:1px solid #e2e8f0">VISIO-10</td></tr></table>
+<h3>7. Contrôle final</h3>
+<p>Vérifiez le titre, les conventions graphiques, la qualité des connexions, l'absence d'éléments isolés, la lisibilité des annotations, les dimensions et l'échelle des plans, ainsi que la présence d'un cartouche complet.</p>
+</section><section class="course-section" id="exercices10">
+<span class="tag">Applications du chapitre 10</span>
+<h2>Exercices — Diagrammes et plans</h2>
+<div class="grid">
+<div class="tile"><strong>Exercice 1 — Échelle</strong><p>Un mur mesure 7,5 m. Quelle longueur doit-il occuper sur un plan à l'échelle 1:50 ? Justifiez votre calcul.</p><details><summary>Voir la correction</summary><p>7,5 m = 750 cm; 750 ÷ 50 = <strong>15 cm</strong>.</p></details></div>
+<div class="tile"><strong>Exercice 2 — Format</strong><p>Vous devez imprimer un plan comportant de nombreux détails. Expliquez pourquoi un format A3 paysage peut être préférable à un format A4 portrait.</p><details><summary>Voir les éléments de réponse</summary><p>Le format A3 offre davantage de surface; l'orientation paysage peut mieux convenir à un plan horizontal. Le choix dépend des proportions du contenu et des contraintes d'impression.</p></details></div>
+<div class="tile"><strong>Exercice 3 — Symboles</strong><p>Choisissez les symboles appropriés pour un processus « Réception → Vérification → Acceptation ou refus → Archivage ». Expliquez vos choix.</p><details><summary>Voir une proposition</summary><p>Début, rectangle « Réception », losange « Conforme ? », deux actions « Accepter » et « Refuser », rectangle « Archiver », puis fin. Les deux branches sont nommées.</p></details></div>
+<div class="tile"><strong>Exercice 4 — Cartouche</strong><p>Rédigez un cartouche complet pour le plan d'une salle de formation. Quels champs seraient inutiles pour un simple organigramme ?</p><details><summary>Voir une proposition</summary><p>Titre, auteur, date, version, référence et échelle. L'échelle peut être indiquée « Sans objet » pour un organigramme logique.</p></details></div>
+</div>
+<h3>Exercice 5 — Diagnostic de qualité</h3>
+<p>Un plan comporte une échelle 1:100, mais les cotes ont été dessinées sans tenir compte des dimensions réelles. Son cartouche ne contient ni date ni version, et plusieurs annotations masquent les symboles. Décrivez les corrections nécessaires dans l'ordre où vous les effectueriez.</p>
+<details><summary>Voir les éléments de correction</summary><p>Vérifier les dimensions réelles et corriger l'échelle, repositionner les éléments, déplacer les annotations, compléter le cartouche, puis contrôler l'impression.</p></details>
+</section><section class="course-section" id="laboratoire10">
+<span class="tag">Laboratoire 10</span>
+<h2>Production d'un diagramme professionnel</h2>
+<p><strong>Travail à faire : finaliser le diagramme.</strong> Durée indicative : 60 à 90 minutes.</p>
+<p><strong>Contexte :</strong> un service de prêt de matériel informatique doit représenter le traitement d'une demande. L'utilisateur soumet une demande; le responsable vérifie la disponibilité du matériel. Si le matériel est disponible, il prépare le prêt et enregistre la remise. Sinon, il informe l'utilisateur. Dans les deux cas, le dossier est clôturé.</p>
+<h3>Consignes de réalisation</h3>
+<ol class="steps"><li>Créer un diagramme de flux sur une page A4 paysage (ou un autre format justifié).</li><li>Ajouter un titre précis et des symboles cohérents.</li><li>Représenter les étapes du processus et une décision « Matériel disponible ? ».</li><li>Relier les formes avec des connecteurs attachés et identifier les branches « Oui » et « Non ».</li><li>Ajouter au moins deux annotations utiles.</li><li>Créer un cartouche indiquant le titre, l'auteur, la date, la version et la référence VISIO-10. Inscrire « Sans objet » dans le champ Échelle pour ce diagramme logique.</li><li>Aligner les formes, harmoniser les espacements et contrôler la lisibilité.</li><li>Enregistrer le document au format Visio disponible, puis exporter en PDF pour la remise.</li></ol>
+<h3>Vérification avant la remise</h3>
+<div class="grid" id="checklist10">
+<label class="tile"><input type="checkbox"/> Toutes les étapes du processus sont présentes.</label>
+<label class="tile"><input type="checkbox"/> Les branches Oui/Non sont identifiées.</label>
+<label class="tile"><input type="checkbox"/> Les connecteurs sont attachés et orientés.</label>
+<label class="tile"><input type="checkbox"/> Les annotations sont lisibles.</label>
+<label class="tile"><input type="checkbox"/> Le cartouche est complet.</label>
+<label class="tile"><input type="checkbox"/> Le format et la présentation sont vérifiés.</label>
+</div>
+<p aria-live="polite" class="feedback" id="progress10">0/6 vérifications effectuées.</p>
+<details><summary>Voir une structure possible</summary><p>Début → Recevoir la demande → Matériel disponible ? → Oui : Préparer le matériel → Enregistrer la remise → Clôturer le dossier → Fin; Non : Informer l'utilisateur → Clôturer le dossier → Fin.</p></details>
+<h3>Barème proposé (sur 20 points)</h3>
+<table><tr><td style="padding:9px;border-bottom:1px solid #e2e8f0"><strong>Critère</strong></td><td style="padding:9px;border-bottom:1px solid #e2e8f0"><strong>Points</strong></td></tr><tr><td style="padding:9px;border-bottom:1px solid #e2e8f0">Exactitude du processus</td><td style="padding:9px;border-bottom:1px solid #e2e8f0">6</td></tr><tr><td style="padding:9px;border-bottom:1px solid #e2e8f0">Symboles et connecteurs</td><td style="padding:9px;border-bottom:1px solid #e2e8f0">4</td></tr><tr><td style="padding:9px;border-bottom:1px solid #e2e8f0">Organisation et lisibilité</td><td style="padding:9px;border-bottom:1px solid #e2e8f0">4</td></tr><tr><td style="padding:9px;border-bottom:1px solid #e2e8f0">Annotations et cartouche</td><td style="padding:9px;border-bottom:1px solid #e2e8f0">4</td></tr><tr><td style="padding:9px;border-bottom:1px solid #e2e8f0">Fichier final et export</td><td style="padding:9px;border-bottom:1px solid #e2e8f0">2</td></tr></table>
+<p><strong>Remise :</strong> fichier Visio et PDF exporté. Le diagramme interactif du laboratoire 9 sert à s'entraîner; il ne remplace pas la production dans Visio.</p>
+</section><section class="course-section" id="evaluation"><h2>Questions de révision</h2><ol class="steps"><li>Quelle est la différence entre une forme et un connecteur ?</li><li>Pourquoi utiliser un losange pour représenter une condition ?</li><li>Comment améliorer la lisibilité d’un diagramme contenant plusieurs étapes ?</li><li>Quel modèle Visio choisiriez-vous pour représenter les étapes d’une inscription en ligne ? Justifiez votre réponse.</li></ol>
+<p class="muted">Remise suggérée : fichier Visio (.vsdx) ou export PDF du diagramme final réalisé dans Microsoft Visio. L’éditeur intégré ci-dessus est un exercice HTML pratique et ne produit pas de fichier .vsdx.</p></section></article></main><footer>Microsoft 365 Learning Hub · Chapitre 9 · Support pratique autonome</footer>
+<script>
+(()=>{'use strict';
+const svg=document.getElementById('diagram'),nodesLayer=document.getElementById('nodes'),edgesLayer=document.getElementById('edges'),feedback=document.getElementById('feedback');
+const KEY='m365-hub-visio-lab9-v1';
+const initial=()=>({nodes:[{id:'n1',type:'start',text:'Début',x:330,y:24},{id:'n2',type:'process',text:'Saisir la note',x:330,y:128},{id:'n3',type:'decision',text:'Note ≥ 60 ?',x:330,y:240}],edges:[['n1','n2'],['n2','n3']]});
+let state=initial(),selected=null,mode='select',source=null,drag=null,next=4;
+try{const saved=JSON.parse(localStorage.getItem(KEY));if(saved&&Array.isArray(saved.nodes)&&Array.isArray(saved.edges)){state=saved;next=Math.max(4,...state.nodes.map(n=>Number(String(n.id).replace(/\D/g,''))||0))+1}}catch{}
+const NS='http://www.w3.org/2000/svg',make=(tag,attrs={})=>{const el=document.createElementNS(NS,tag);Object.entries(attrs).forEach(([k,v])=>el.setAttribute(k,v));return el};
+const dims={start:[120,54],process:[150,60],decision:[170,88]};
+function center(n){const [w,h]=dims[n.type];return [n.x+w/2,n.y+h/2]}
+function borderPoint(n,target){const [cx,cy]=center(n),[tx,ty]=target,[w,h]=dims[n.type];let dx=tx-cx,dy=ty-cy;if(!dx&&!dy)dy=1;const scale=n.type==='decision'?1/(Math.abs(dx)/(w/2)+Math.abs(dy)/(h/2)):Math.min((w/2)/(Math.abs(dx)||1e-9),(h/2)/(Math.abs(dy)||1e-9));return [cx+dx*scale,cy+dy*scale]}
+function render(){
+nodesLayer.replaceChildren();edgesLayer.replaceChildren();
+for(const [a,b] of state.edges){const na=state.nodes.find(n=>n.id===a),nb=state.nodes.find(n=>n.id===b);if(!na||!nb)continue;const p=borderPoint(na,center(nb)),q=borderPoint(nb,center(na));edgesLayer.append(make('line',{x1:p[0],y1:p[1],x2:q[0],y2:q[1],class:'edge','marker-end':'url(#arrow)'}))}
+for(const n of state.nodes){const [w,h]=dims[n.type],g=make('g',{class:'node'+(selected===n.id?' selected':''),'data-id':n.id,transform:`translate(${n.x},${n.y})`,tabindex:'0',role:'button','aria-label':`${n.type}: ${n.text}`});
+let shape;if(n.type==='decision')shape=make('polygon',{points:`${w/2},0 ${w},${h/2} ${w/2},${h} 0,${h/2}`});else shape=make('rect',{width:w,height:h,rx:n.type==='start'?27:5});
+shape.setAttribute('class','shape');shape.setAttribute('fill',n.type==='start'?'#dbeafe':n.type==='decision'?'#fef3c7':'#dcfce7');shape.setAttribute('stroke',n.type==='start'?'#2563eb':n.type==='decision'?'#d97706':'#059669');shape.setAttribute('stroke-width','2');
+const t=make('text',{x:w/2,y:h/2,'text-anchor':'middle','dominant-baseline':'middle'});const words=n.text.split(' ');if(n.text.length>20){const split=Math.ceil(words.length/2);[words.slice(0,split).join(' '),words.slice(split).join(' ')].forEach((line,i)=>{const span=make('tspan',{x:w/2,dy:i?17:-7});span.textContent=line;t.append(span)})}else t.textContent=n.text;g.append(shape,t);nodesLayer.append(g);
+g.addEventListener('pointerdown',e=>{if(mode==='connect')return;selected=n.id;const p=point(e);drag={id:n.id,dx:p.x-n.x,dy:p.y-n.y,moved:false};render()});
+g.addEventListener('click',()=>activate(n.id));g.addEventListener('dblclick',()=>rename(n.id));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();activate(n.id)}})
+}}
+function point(e){const pt=svg.createSVGPoint();pt.x=e.clientX;pt.y=e.clientY;const m=svg.getScreenCTM();return m?pt.matrixTransform(m.inverse()):{x:0,y:0}}
+window.addEventListener('pointermove',e=>{if(!drag)return;const n=state.nodes.find(n=>n.id===drag.id);if(!n)return;const p=point(e);n.x=Math.max(0,Math.min(780-dims[n.type][0],p.x-drag.dx));n.y=Math.max(0,Math.min(490-dims[n.type][1],p.y-drag.dy));drag.moved=true;render()});
+window.addEventListener('pointerup',()=>drag=null);window.addEventListener('pointercancel',()=>drag=null);
+function activate(id){if(mode==='select'){selected=id;render();return}if(!source){source=id;selected=id;feedback.textContent='Choisissez maintenant la forme de destination.';render();return}if(source!==id&&!state.edges.some(([a,b])=>a===source&&b===id))state.edges.push([source,id]);source=null;selected=id;feedback.textContent='Connexion ajoutée.';render()}
+function rename(id=selected){const n=state.nodes.find(n=>n.id===id);if(!n){feedback.textContent='Sélectionnez une forme.';return}const v=prompt('Texte de la forme :',n.text);if(v!==null&&v.trim()){n.text=v.trim().slice(0,70);render()}}
+document.querySelectorAll('[data-add]').forEach(b=>b.addEventListener('click',()=>{const type=b.dataset.add,id='n'+next++;state.nodes.push({id,type,text:type==='start'?'Fin':type==='decision'?'Condition ?':'Nouvelle étape',x:Math.min(570,50+(state.nodes.length%4)*155),y:360});selected=id;render();feedback.textContent='Forme ajoutée. Double-cliquez pour la renommer.'}));
+document.getElementById('connectBtn').onclick=()=>{mode=mode==='select'?'connect':'select';source=null;const b=document.getElementById('connectBtn');b.textContent='Mode : '+(mode==='connect'?'Relier':'Sélection');b.setAttribute('aria-pressed',String(mode==='connect'));feedback.textContent=mode==='connect'?'Cliquez sur la source, puis sur la destination.':'Mode sélection activé.'};
+document.getElementById('renameBtn').onclick=()=>rename();
+document.getElementById('deleteBtn').onclick=()=>{if(!selected)return;state.nodes=state.nodes.filter(n=>n.id!==selected);state.edges=state.edges.filter(e=>!e.includes(selected));selected=null;render()};
+document.getElementById('resetBtn').onclick=()=>{if(!confirm('Réinitialiser le laboratoire ?'))return;state=initial();selected=null;source=null;next=4;localStorage.removeItem(KEY);render();feedback.textContent='Diagramme réinitialisé.'};
+document.getElementById('saveBtn').onclick=()=>{try{localStorage.setItem(KEY,JSON.stringify(state));feedback.textContent='Diagramme enregistré dans ce navigateur.'}catch{feedback.textContent='Enregistrement local indisponible.'}};
+document.getElementById('exportBtn').onclick=()=>{const clone=svg.cloneNode(true);clone.setAttribute('xmlns',NS);clone.setAttribute('width','780');clone.setAttribute('height','490');const css=make('style');css.textContent='.edge{stroke:#64748b;stroke-width:2.5;fill:none}.node text{font-family:Arial,sans-serif;font-size:13px;font-weight:bold;fill:#172554}';clone.insertBefore(css,clone.firstChild);const blob=new Blob([new XMLSerializer().serializeToString(clone)],{type:'image/svg+xml;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='laboratoire9-diagramme.svg';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);feedback.textContent='Export SVG lancé.'};
+document.getElementById('checkBtn').onclick=()=>{const normalized=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');const find=re=>state.nodes.find(n=>re.test(normalized(n.text)));const start=find(/^debut$/),input=find(/saisir.*note/),decision=state.nodes.find(n=>n.type==='decision'&&/60/.test(n.text)),pass=find(/reussi/),fail=find(/echec/),end=state.nodes.find(n=>n.type==='start'&&/^fin$/.test(normalized(n.text)));const has=(a,b)=>a&&b&&state.edges.some(([x,y])=>x===a.id&&y===b.id);const checks=[!!start,!!input,!!decision,!!pass,!!fail,!!end,has(start,input),has(input,decision),has(decision,pass),has(decision,fail),has(pass,end),has(fail,end)];const score=checks.filter(Boolean).length;feedback.textContent=`Résultat : ${score}/12 critères validés. `+(score===12?'Bravo ! Le diagramme contient toutes les étapes et connexions attendues.':'Vérifiez les intitulés et les connexions. Les deux résultats doivent mener à Fin.');};
+document.querySelectorAll('#checklist10 input').forEach(el=>el.addEventListener('change',()=>{const all=[...document.querySelectorAll('#checklist10 input')];document.getElementById('progress10').textContent=`${all.filter(x=>x.checked).length}/${all.length} vérifications effectuées.`;}));
+render();
+})();
+</script>
+<script>document.addEventListener('DOMContentLoaded',()=>{const links=[...document.querySelectorAll('.course-sidebar>a')];const targets=links.map(a=>document.querySelector(a.getAttribute('href')));if('IntersectionObserver' in window){const obs=new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id));}}},{rootMargin:'-100px 0px -65% 0px'});targets.filter(Boolean).forEach(t=>obs.observe(t));}});</script></body></html>
